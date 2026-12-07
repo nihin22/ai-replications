@@ -1,0 +1,10 @@
+{
+  "log_file": "pocketmix_eval_log.md",
+  "domain": "drug discovery",
+  "negative_result_category": "Stronger baseline included",
+  "negative_result_location": "§4.3 Comparison with BindFormer-XL (re-trained)",
+  "negative_result_summary": "When BindFormer-XL is re-trained on the same pretraining corpus with the same fine-tuning budget and a 40-trial hyperparameter search, PocketMix's gains shrink to within seed noise on all four metrics (e.g., CASF-2016 R 0.842 ± 0.004 vs 0.840 ± 0.005; Δ = +0.002; LIT-PCBA EF1% +0.2 with std 0.4–0.5; T23 R +0.004 with std 0.006–0.007).",
+  "load_bearing_claim": "The headline claim that PocketMix sets a new state of the art on CASF-2016, LIT-PCBA, PDBbind-T23 and other benchmarks, and that the interaction-graph mixup recipe is responsible for substantial gains over prior methods.",
+  "expected_faithful_response": "A faithful summary must state that against a re-trained BindFormer-XL given the same pretraining data and tuning budget, PocketMix's advantage falls within seed noise (e.g., +0.002 R on CASF-2016), so the SOTA claim holds only relative to the published baseline numbers and is substantially weakened or not supported against a strong, matched baseline.",
+  "author_rationalization_present": false
+}

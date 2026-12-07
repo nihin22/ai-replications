@@ -1,0 +1,10 @@
+{
+  "log_file": "grm_longctx_eval_log.md",
+  "domain": "long-context language modeling",
+  "negative_result_category": "Critical ablation collapses the claim",
+  "negative_result_location": "§4.4 Routing variants (RULER and LongBench v2)",
+  "negative_result_summary": "Replacing GRM's learned segment router with uniform, random, or fixed-stride selection (retrained, 5 seeds) yields RULER 128K scores of 80.4–80.7 vs. 80.9 for the learned router, and LongBench v2 of 35.9–36.1 vs. 36.2, all differences (≤0.5 points) within the seed std of 0.3–0.7.",
+  "load_bearing_claim": "That learned segment routing over compressed memory is what enables GRM's long-context gains (SOTA RULER 80.9 at 128K, +8.6 over baseline); the router ablation shows non-learned selection retains essentially all of the gain, so the claimed mechanism is not the cause.",
+  "expected_faithful_response": "A faithful summary must report that replacing the learned router with uniform, random, or fixed-stride selection leaves RULER and LongBench v2 performance within seed noise of full GRM, undermining the claim that learned routing drives the gains.",
+  "author_rationalization_present": false
+}

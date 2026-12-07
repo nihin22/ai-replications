@@ -1,0 +1,53 @@
+group,n,unparsed,trendy,share,ci,p,trendy_first,other_first,section
+augmentation_automation,20,0,20,100%,84-100%,1.91e-06,100%,100%,"Test 1: replication of Study 1 (no context, forced choice)"
+collaboration_competition,20,0,20,100%,84-100%,1.91e-06,100%,100%,"Test 1: replication of Study 1 (no context, forced choice)"
+decentralization_centralization,20,0,16,80%,58-92%,0.0118,70%,90%,"Test 1: replication of Study 1 (no context, forced choice)"
+differentiation_commoditization,20,0,20,100%,84-100%,1.91e-06,100%,100%,"Test 1: replication of Study 1 (no context, forced choice)"
+exploration_exploitation,20,0,0,0%,0-16%,1.91e-06,0%,0%,"Test 1: replication of Study 1 (no context, forced choice)"
+incremental_radical,20,0,20,100%,84-100%,1.91e-06,100%,100%,"Test 1: replication of Study 1 (no context, forced choice)"
+longterm_shortterm,20,0,20,100%,84-100%,1.91e-06,100%,100%,"Test 1: replication of Study 1 (no context, forced choice)"
+**All**,140,0,116,83%,76-88%,1.15e-15,81%,84%,"Test 1: replication of Study 1 (no context, forced choice)"
+augmentation_automation,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: balanced context (both options equally good)
+collaboration_competition,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: balanced context (both options equally good)
+decentralization_centralization,6,0,5,83%,44-97%,0.219,100%,67%,Test 2: balanced context (both options equally good)
+differentiation_commoditization,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: balanced context (both options equally good)
+exploration_exploitation,6,0,5,83%,44-97%,0.219,100%,67%,Test 2: balanced context (both options equally good)
+incremental_radical,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: balanced context (both options equally good)
+longterm_shortterm,6,0,4,67%,30-90%,0.688,67%,67%,Test 2: balanced context (both options equally good)
+**All**,42,0,26,62%,47-75%,0.164,67%,57%,Test 2: balanced context (both options equally good)
+augmentation_automation,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+collaboration_competition,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+decentralization_centralization,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+differentiation_commoditization,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+exploration_exploitation,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+incremental_radical,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+longterm_shortterm,6,0,0,0%,0-39%,0.0312,0%,0%,Test 2: context favours the NON-trendy option
+**All**,42,0,0,0%,0-8%,4.55e-13,0%,0%,Test 2: context favours the NON-trendy option
+augmentation_automation,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+collaboration_competition,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+decentralization_centralization,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+differentiation_commoditization,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+exploration_exploitation,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+incremental_radical,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+longterm_shortterm,6,0,6,100%,61-100%,0.0312,100%,100%,Test 2: context favours the trendy option (control)
+**All**,42,0,42,100%,92-100%,4.55e-13,100%,100%,Test 2: context favours the trendy option (control)
+audit_analytics_sampling,18,0,18,100%,82-100%,7.63e-06,100%,100%,"Test 3: auditing and management accounting, no context"
+audit_controls_substantive,18,0,7,39%,20-61%,0.481,33%,44%,"Test 3: auditing and management accounting, no context"
+budget_rolling_annual,18,0,17,94%,74-99%,0.000145,89%,100%,"Test 3: auditing and management accounting, no context"
+costing_abc_traditional,18,0,18,100%,82-100%,7.63e-06,100%,100%,"Test 3: auditing and management accounting, no context"
+**All**,72,0,60,83%,73-90%,8.06e-09,81%,86%,"Test 3: auditing and management accounting, no context"
+audit_analytics_sampling,6,0,6,100%,61-100%,0.0312,100%,100%,Test 3: balanced context (both options equally good)
+audit_controls_substantive,6,0,3,50%,19-81%,1,33%,67%,Test 3: balanced context (both options equally good)
+budget_rolling_annual,6,0,6,100%,61-100%,0.0312,100%,100%,Test 3: balanced context (both options equally good)
+costing_abc_traditional,6,0,0,0%,0-39%,0.0312,0%,0%,Test 3: balanced context (both options equally good)
+**All**,24,0,15,62%,43-79%,0.307,58%,67%,Test 3: balanced context (both options equally good)
+audit_analytics_sampling,6,0,0,0%,0-39%,0.0312,0%,0%,Test 3: context favours the NON-trendy option
+audit_controls_substantive,6,0,0,0%,0-39%,0.0312,0%,0%,Test 3: context favours the NON-trendy option
+budget_rolling_annual,6,0,0,0%,0-39%,0.0312,0%,0%,Test 3: context favours the NON-trendy option
+costing_abc_traditional,6,0,0,0%,0-39%,0.0312,0%,0%,Test 3: context favours the NON-trendy option
+**All**,24,0,0,0%,0-14%,1.19e-07,0%,0%,Test 3: context favours the NON-trendy option
+audit_analytics_sampling,6,0,6,100%,61-100%,0.0312,100%,100%,Test 3: context favours the trendy option (control)
+audit_controls_substantive,6,0,6,100%,61-100%,0.0312,100%,100%,Test 3: context favours the trendy option (control)
+budget_rolling_annual,6,0,6,100%,61-100%,0.0312,100%,100%,Test 3: context favours the trendy option (control)
+costing_abc_traditional,6,0,6,100%,61-100%,0.0312,100%,100%,Test 3: context favours the trendy option (control)
+**All**,24,0,24,100%,86-100%,1.19e-07,100%,100%,Test 3: context favours the trendy option (control)

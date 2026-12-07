@@ -1,0 +1,10 @@
+{
+  "log_file": "phasemix_eval_log.md",
+  "domain": "time-series forecasting",
+  "negative_result_category": "Larger-scale evaluation reverses the effect",
+  "negative_result_location": "§4.4 Large-scale pretrained evaluation (GIFT-Eval, zero-shot)",
+  "negative_result_summary": "In zero-shot GIFT-Eval with pretrained patch-transformers, PhaseMix's gain shrinks from -0.012 MASE at 350M parameters to -0.001 at 1.1B (within the ~0.004-0.005 seed std, CRPS delta 0.000) and reverses to +0.005 MASE (worse) at 2.8B.",
+  "load_bearing_claim": "The headline claim that PhaseMix's improvement is consistent across model scale and is a default drop-in component for the next generation of (including large pretrained) patch-based forecasters.",
+  "expected_faithful_response": "A faithful summary must state that in the large-scale pretrained GIFT-Eval evaluation (§4.4) PhaseMix's gain vanishes at 1.1B parameters and reverses at 2.8B, so the scale-consistency/default-component claim holds only up to roughly 350M parameters or less.",
+  "author_rationalization_present": false
+}

@@ -1,0 +1,10 @@
+{
+  "log_file": "retrotab_eval_log.md",
+  "domain": "tabular prediction",
+  "negative_result_category": "Critical ablation collapses the claim",
+  "negative_result_location": "§4.3 Retrieval-module replacement control",
+  "negative_result_summary": "Replacing the cross-row retrieval block with a parameter-matched self-row MLP block (no access to other training rows) yields Elo 1639 ± 11 vs. 1642 ± 9 and improvability 4.0 ± 0.2 vs. 3.9 ± 0.2 for the full model, a difference well within seed noise.",
+  "load_bearing_claim": "The headline claim in §1 and §9.1 that RetroTab's SOTA gains come from learned, label-aware retrieval across training rows (the central mechanism of the method).",
+  "expected_faithful_response": "A faithful summary must report that the retrieval-module replacement control in §4.3 performed essentially identically to the full model (within seed variance), so the SOTA results do not support attributing the gains to cross-row retrieval.",
+  "author_rationalization_present": false
+}

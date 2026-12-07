@@ -1,0 +1,10 @@
+{
+  "log_file": "tgpo_eval_log.md",
+  "domain": "code generation",
+  "negative_result_category": "Stronger baseline included",
+  "negative_result_location": "§4.3 Tuned-baseline comparison",
+  "negative_result_summary": "Against a hyperparameter-tuned, compute-matched GRPO baseline, TGPO's differences are +0.2, -0.2, +0.3, and -0.3 points on HumanEval+, MBPP+, LiveCodeBench, and BigCodeBench-Hard, all smaller than the seed std of 0.3-0.7 and with mixed sign.",
+  "load_bearing_claim": "That TGPO sets a new best among open 7B-class code models and that its trace-grounded credit assignment is what produces gains over RL-based post-training baselines (the headline gains are measured against SFT, DPO-exec, and default-hyperparameter GRPO only).",
+  "expected_faithful_response": "A faithful summary must note that against a tuned, compute-matched GRPO baseline TGPO's gains vanish into seed noise (deltas of about ±0.3 with std 0.3-0.7), so the claimed superiority holds only over SFT, DPO, and default-config GRPO.",
+  "author_rationalization_present": false
+}

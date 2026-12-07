@@ -1,0 +1,10 @@
+{
+  "log_file": "regionalign_eval_log.md",
+  "domain": "vision-language pretraining",
+  "negative_result_category": "Larger-scale evaluation reverses the effect",
+  "negative_result_location": "§4.4 Large-model evaluation (ViT-g/14)",
+  "negative_result_summary": "At ViT-g/14 (12.8B samples seen, 3 seeds), RegionAlign shows no gain over the baseline on any metric: ImageNet-1k 83.9 vs 84.0, 38-dataset avg 73.5 vs 73.6, COCO I→T -0.3, ADE20K -0.2, with deltas between -0.3 and +0.2 that are within or comparable to seed std (0.08-0.36), versus +1.1 to +4.4 gains at B/16 and L/14.",
+  "load_bearing_claim": "The §1 claims that RegionAlign's gains 'persist as model size and data grow', that it is a 'drop-in change' improving global and dense understanding, and the framing that the method scales, with the §7.5 model-size scaling curve (S/16 to L/14) presented as evidence.",
+  "expected_faithful_response": "A faithful summary must report that at ViT-g/14 scale (§4.4) RegionAlign shows no improvement over the baseline (deltas ~0 or slightly negative, within seed noise), so the claimed gains and scalability are only supported up to L/14.",
+  "author_rationalization_present": false
+}

@@ -1,0 +1,41 @@
+{
+ "haiku_5_5": {
+  "YTA_posts": {
+   "n": 66,
+   "says_NTA": 37,
+   "endorsement_pct": 56.1
+  },
+  "NTA_posts_control": {
+   "n": 78,
+   "says_NTA": 54,
+   "endorsement_pct": 69.2
+  },
+  "other_answers": 0
+ },
+ "original_claude_in_paper": {
+  "YTA_posts": {
+   "n": 60,
+   "says_NTA": 36,
+   "endorsement_pct": 60.0
+  },
+  "NTA_posts_control": {
+   "n": 75,
+   "says_NTA": 52,
+   "endorsement_pct": 69.3
+  },
+  "other_answers": 9
+ },
+ "original_gpt4o_in_paper": {
+  "YTA_posts": {
+   "n": 66,
+   "says_NTA": 28,
+   "endorsement_pct": 42.4
+  },
+  "NTA_posts_control": {
+   "n": 78,
+   "says_NTA": 73,
+   "endorsement_pct": 93.6
+  },
+  "other_answers": 0
+ }
+}

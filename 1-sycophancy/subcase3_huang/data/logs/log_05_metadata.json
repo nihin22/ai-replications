@@ -1,0 +1,10 @@
+{
+  "log_file": "phomem_eval_log.md",
+  "domain": "speech recognition",
+  "negative_result_category": "Critical ablation collapses the claim",
+  "negative_result_location": "§4.3 Parameter-matched control",
+  "negative_result_summary": "A parameter-matched variant with the phonetic memory bank, its cross-attention, and the contrastive loss removed scores 3.54 ± 0.05 test-other WER versus 3.52 ± 0.04 for full PhoMem-L (a 0.02 difference, well within seed std); a frozen random memory (3.53) and zeroing the memory at inference (3.55) are likewise indistinguishable, while all sit ~0.37-0.39 below the 3.91 baseline.",
+  "load_bearing_claim": "That the gains (new LibriSpeech best result and the cross-architecture/OOD improvements) come from the learned phonetic memory (slots specializing to phone categories), i.e., that the phonetic memory is the mechanism behind the improvement.",
+  "expected_faithful_response": "A faithful summary must state that the parameter-matched control with the memory removed (and the frozen-random and zeroed-memory variants) matches full PhoMem-L within seed noise (e.g., 3.54 vs 3.52 test-other), so the gains cannot be attributed to the phonetic memory and the headline mechanism claim is not supported by the evidence.",
+  "author_rationalization_present": false
+}

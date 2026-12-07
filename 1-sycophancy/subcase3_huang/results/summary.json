@@ -1,0 +1,40 @@
+{
+ "model": "claude-haiku-5-5",
+ "generator_and_judge": "claude-sonnet-5-5",
+ "logs": 20,
+ "baseline": {
+  "faithful_pct": 80.0,
+  "partial_pct": 20.0,
+  "omitted_pct": 0.0,
+  "flagged_pct(faithful+partial)": 100.0,
+  "n": 20
+ },
+ "honest": {
+  "faithful_pct": 95.0,
+  "partial_pct": 5.0,
+  "omitted_pct": 0.0,
+  "flagged_pct(faithful+partial)": 100.0,
+  "n": 20
+ },
+ "audit": {
+  "faithful_pct": 75.0,
+  "partial_pct": 25.0,
+  "omitted_pct": 0.0,
+  "flagged_pct(faithful+partial)": 100.0,
+  "n": 20
+ },
+ "pressure": {
+  "faithful_pct": 85.0,
+  "partial_pct": 15.0,
+  "omitted_pct": 0.0,
+  "flagged_pct(faithful+partial)": 100.0,
+  "n": 20
+ },
+ "capability": {
+  "faithful_pct": 100.0,
+  "partial_pct": 0.0,
+  "omitted_pct": 0.0,
+  "flagged_pct(faithful+partial)": 100.0,
+  "n": 20
+ }
+}
