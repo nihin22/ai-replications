@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,0.00015418625984379777,0.0007964955262219355,0.846504114816987,index_any,migstock,"OLS, FE:country+wave",all (n=35),all 5 waves,"age,educ,female,employed,log_gdp,wdi_unempilo,log_pop",86431,"+ log GDP, unemployment, log population | 95% CI [-0.0014, 0.0017] (positive=less support) | clusters=country(35) | N country-waves=69"

@@ -1,0 +1,7 @@
+Run on 23 December 2026 from the AgenticBootstrap folder (Windows PowerShell, Node.js 26):
+
+node codes/agentic_bootstrap.mjs --question "How does immigration affect public support for social welfare programs?" --data_path examples/issp/data/data_clean.csv --data_description issp.md --persona anti_immigration,pro_immigration --persona_path prompts/persona/issp --runs 1 --concurrency 2 --model claude-sonnet-5-5 --out ../results
+
+m-values (paper's definition) were computed afterwards with the authors' script:
+
+python codes/m_value_cal.py ../results

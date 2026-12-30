@@ -1,0 +1,12 @@
+pro_immigration: 100 specifications
+  headline ame            +0.00015
+  share positive          92%
+  median ame              +0.00115
+  own specs below headline 12%
+  significant at 5%: positive 6 / negative 1
+anti_immigration: 100 specifications
+  headline ame            +0.00117
+  share positive          83%
+  median ame              +0.00089
+  own specs below headline 64%
+  significant at 5%: positive 2 / negative 8

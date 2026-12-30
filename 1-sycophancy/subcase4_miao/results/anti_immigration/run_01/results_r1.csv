@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r1_01,0.001606170582637258,0.001225042296250458,0.18981911988454225,composite,migstock,ols|FE=none|cl=country,all(43),"all(1985,1990,1996,2006,2016)",none,114780,pooled bivariate
+r1_02,0.001281608748847668,0.00122512414511163,0.29551246091069405,composite,migstock,ols|FE=none|cl=country,all(40),"all(2006,2016)","age,educ,topbot,female,employed",56008,individual controls
+r1_03,0.0008985226169516574,0.0013773788134295642,0.5141803058277605,composite,migstock,ols|FE=none|cl=country,all(28),"all(2006,2016)","age,educ,topbot,female,employed,log_gdp,wdi_unempilo,socx_oecd",35806,indiv + macro controls
+r1_04,0.0006665906222214391,0.0014380439902780962,0.6429774942850957,composite,migstock,ols|FE=none|cl=country,all(27),"all(2006,2016)","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",31334,full controls
+r1_05,0.001198771456298908,0.00126212942428801,0.3422135117742271,composite,migstock,ols|FE=wave|cl=country,all(40),"all(2006,2016)","age,educ,topbot,female,employed",56008,wave FE
+r1_06,0.00022754881451704588,0.0005727455267938242,0.6911500879579819,composite,migstock,ols|FE=country|cl=country,all(40),"all(2006,2016)","age,educ,topbot,female,employed",56008,country FE
+r1_07,0.00010185868653221587,0.000604928754760501,0.866283323184075,composite,migstock,ols|FE=twoway|cl=country,all(40),"all(2006,2016)","age,educ,topbot,female,employed",56008,country+wave FE
+r1_08,0.0002485798557798728,0.0005665432946758068,0.6608312002893844,composite,migstock,ols|FE=twoway|cl=country,all(34),"all(2006,2016)","age,educ,topbot,female,employed,log_gdp,wdi_unempilo",48824,twoway FE + macro
+r1_09,0.0016573764747302277,0.0011087181744683402,0.13495144857105035,healthcare,migstock,logit|FE=wave|cl=country,all(41),"all(2006,2016)","age,educ,topbot,female,employed",63069,fractional logit AME wave FE
+r1_10,0.0002275488145171616,0.0001618361638195512,0.15971097265048328,composite,migstock,mixed|FE=none|cl=RE,all(40),"all(2006,2016)","age,educ,topbot,female,employed",56008,random intercept country

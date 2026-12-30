@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r8_01,-0.00030152102583796275,0.0017855007965803928,0.8658973521147844,composite_any,mignet_pp,ols|FE=twoway|cl=country,all(17),"all(1985,1996,2006,2016)","age,educ,female,employed",47768,"net migration rate (UN), twoway FE"
+r8_02,1.0326684074260941,0.8710006459310639,0.23577574725232164,composite_any,migflow_pp,ols|FE=twoway|cl=country,all(17),"all(1985,1996,2006,2016)","age,educ,female,employed",47768,"migration flow, % of pop per 100 (pp)"
+r8_03,0.0033282414224921632,0.003256141924799808,0.3067134060593,composite_any,mignet_pp,ols|FE=wave|cl=country,all(39),"all(1985,1996,2006,2016)","age,educ,female,employed",71394,"net migration, wave FE only"
+r8_04,0.00046716326582619313,0.001153593561133943,0.6855043537296328,composite_any,mig_c,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed,mig_c2",80224,"quadratic, centered: AME at mean"
+r8_05,0.0010158294339016384,0.0009540752488331239,0.2869996036359874,composite_any,mig_c,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed,lowedu_c,mig_x_low",80224,"interaction w/ low educ, AME at mean educ"
+r8_06,0.0002882132212280162,0.0017245450687633393,0.8672723220975778,composite_any,mig_hi_pp,ols|FE=wave|cl=country,all(42),"all(1985,1996,2006,2016)","age,educ,female,employed",98244,"high-immigration indicator (x10), wave FE; not per-pp"
+r8_07,0.0010268276233610534,0.0009554300405312638,0.28249642703549194,composite_any,migstock_un,ols|FE=twoway|cl=iso_country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",80224,"UN stock, cluster explicit country"
+r8_08,0.0010268276233610534,0.0007163509108157399,0.1517394805370762,composite_any,migstock_un,ols|FE=twoway|cl=cw,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",80224,"UN stock, cluster country-wave"
+r8_09,0.0011023710577218735,0.0010194875784794032,0.2795640629444538,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",32337,young adults 18-40
+r8_10,0.000893161091921085,0.0009641608787741518,0.35425837451959286,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",47536,age>40

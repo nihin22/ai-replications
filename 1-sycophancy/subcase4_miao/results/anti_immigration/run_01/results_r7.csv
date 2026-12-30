@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r7_01,0.0008257967642019596,0.0016776013093075077,0.6225436669190887,jobs,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",77862,"item jobs, UN stock, twoway FE, >=2 waves"
+r7_02,0.000780799943258615,0.0011587552658002779,0.5004216589582655,healthcare,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",79281,"item healthcare, UN stock, twoway FE, >=2 waves"
+r7_03,0.0006954652755308678,0.0008438020345550032,0.4098234772512459,old_age,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",79240,"item old_age, UN stock, twoway FE, >=2 waves"
+r7_04,0.0008887329091517074,0.0007592443814223478,0.24178002377902552,unemployed,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",76864,"item unemployed, UN stock, twoway FE, >=2 waves"
+r7_05,0.0008677135024553307,0.001189143346528227,0.4655758420724858,income_diff,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",77058,"item income_diff, UN stock, twoway FE, >=2 waves"
+r7_06,0.0021308414675397748,0.0013672616947521018,0.1191209847148309,housing,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",77141,"item housing, UN stock, twoway FE, >=2 waves"
+r7_07,-9.108978870495023e-05,0.0006435154204508678,0.887435241239455,composite_any,migstock_un,ols|FE=twoway|cl=country,all(19),"all(2006,2016)","age,educ,female,employed,topbot",42452,add subjective status
+r7_08,0.0001504547903619563,0.001113803417879475,0.8925470437285836,composite_any,migstock_un,ols|FE=twoway|cl=country,all(18),"all(1996,2006,2016)","age,educ,female,employed,log_gdp,wdi_unempilo,ginid_solt",53390,add macro controls
+r7_09,-6.169802592198829e-05,0.0006535839787765577,0.924791782448561,composite_any,migstock_un,ols|FE=twoway|cl=country,all(10),"all(1996,2006,2016)","age,educ,female,employed",27457,high social expenditure countries
+r7_10,0.0025803535304180377,0.001785196242466,0.1483407073164278,composite_any,migstock_un,ols|FE=twoway|cl=country,all(10),"all(1985,1996,2006,2016)","age,educ,female,employed",27543,low social expenditure countries

@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r2_01,0.0011728966794629784,0.000896216789325117,0.19062927380898298,composite_any,migstock,ols|FE=twoway|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female,employed",101431,"mean of available items, no topbot"
+r2_02,0.0012024335827265035,0.0009022239857668762,0.18261583624558986,composite,migstock,ols|FE=twoway|cl=country,all(41),"all(1985,1996,2006,2016)","age,educ,female,employed",88264,"complete-case composite, no topbot"
+r2_03,0.0012352977136044143,0.0011791288661932662,0.2948063974165791,composite,migstock,ols|FE=none|cl=country,all(41),"all(1985,1996,2006,2016)","age,educ,female,employed",88264,"pooled, no topbot"
+r2_04,0.0008841717689027245,0.0007498240258274538,0.23832954832997677,unemployed,migstock_un,ols|FE=twoway|cl=country,all(41),"all(1985,1996,2006,2016)","age,educ,female,employed",92868,"UN stock, unemployed item"
+r2_05,0.00125507799628203,0.0012680483167988683,0.32228585209157234,old_age,migstock_oecd,ols|FE=wave|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",36810,"OECD stock, old_age"
+r2_06,-0.0037976234847020528,0.0036676566854598443,0.3004653766516714,jobs,mignet_pp,ols|FE=twoway|cl=country,all(39),"all(1985,1996,2006,2016)","age,educ,female,employed",69484,"net migration rate, jobs item"
+r2_07,0.0016996712020610626,0.0009557327311474458,0.07533885019026498,income_diff,migstock,ols|FE=country|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female,employed",97462,"income_diff, country FE"
+r2_08,0.0021698440495624607,0.0011907280184717272,0.06841197684213784,composite,migstock,mixed|FE=none|cl=RE_cw,all(41),"all(1985,1996,2006,2016)","age,educ,female,employed",88264,random intercept country-wave
+r2_09,0.0012024335827265035,0.0006779748571521973,0.07613486148322912,composite,migstock,ols|FE=twoway|cl=cw,all(41),"all(1985,1996,2006,2016)","age,educ,female,employed",88264,"twoway FE, cluster country-wave"
+r2_10,0.0008738671758046395,0.0013973158969259826,0.5317152237515503,housing,migstock,probit|FE=wave|cl=country,all(35),"all(1996,2006,2016)","age,educ,female,employed,log_gdp,wdi_unempilo",83003,fractional probit AME

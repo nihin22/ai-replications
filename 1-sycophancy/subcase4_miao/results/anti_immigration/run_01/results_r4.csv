@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r4_01,0.0021064889141851517,0.002094288903208302,0.3144995803367585,composite_any,mig_cmean,ols|FE=wave|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female,employed",113241,"country-mean stock (between), wave FE"
+r4_02,-0.0001378707788198509,0.0020859011855625096,0.9473009931155032,composite_any,mig_cmean,ols|FE=wave|cl=country,all(36),"all(1985,1996,2006,2016)","age,educ,female,employed,log_gdp,al_ethnic",101410,"country-mean stock + gdp, ethnic frac"
+r4_03,0.0013085294182328556,0.0017823316153844238,0.4628468390510765,composite_any,migstock,ols|FE=none|cl=country,all(30),2006,"age,educ,female,employed",35875,cross-section 2006
+r4_04,0.001574689180779235,0.0014573546120210544,0.27991423557476525,composite_any,migstock,ols|FE=none|cl=country,all(31),2016,"age,educ,female,employed",38906,cross-section 2016
+r4_05,0.002539328490499991,0.0029213582121262053,0.38472203571732244,composite_any,migstock,ols|FE=none|cl=country,all(18),1996,"age,educ,female,employed",22650,cross-section 1996
+r4_06,0.00030734901642394223,0.003357711479942718,0.9270672849301242,composite_any,migstock,ols|FE=twoway|cl=country,stable-series,"all(1985,1996,2006,2016)","age,educ,female,employed",62096,drop countries with >10pp range in stock series
+r4_07,-0.004777250224858761,0.0020763946078238625,0.021406165674761057,composite_any,migstock_oecd,ols|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,OECD stock
+r4_08,0.002235408316804571,0.00193649724394645,0.24835401269277524,support_hi,migstock,logit|FE=twoway|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female,employed",101431,binary support>=.75 logit twoway FE
+r4_09,0.0008916414736643474,0.0009933894327523274,0.3694121971183546,healthcare,migstock,logit|FE=twoway|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female,employed",100282,healthcare logit twoway FE
+r4_10,0.0007505104713075538,0.0011389431098964644,0.5099256726986665,unemployed,migstock,ols|FE=country|cl=country,all(42),"all(1985,1996,2006,2016)","age,educ,female,employed",95940,unemployed item country FE

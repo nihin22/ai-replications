@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r5_01,-0.004777250224858761,0.0020763946078238625,0.021406165674761057,composite_any,migstock_oecd,ols|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,"OECD stock, common sample"
+r5_02,-0.004780593983388753,0.0020333111903831132,0.01871612132756728,composite_any,migstock_un,ols|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,"UN stock, same sample as OECD"
+r5_03,-0.004724155141541502,0.002021809804043135,0.019460137822546297,composite_any,migstock_wb,ols|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,"WB stock, same sample as OECD"
+r5_04,-0.0046473159913426225,0.0010546988747141513,1.0515298985547261e-05,composite_any,migstock_oecd,ols|FE=country|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,"OECD stock, country FE only (common sample)"
+r5_05,0.00014994556764980497,0.0014418448275926488,0.9171728129764589,composite_any,migstock_oecd,ols|FE=wave|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,"OECD stock, wave FE only"
+r5_06,-0.004777250224858761,0.0014729186424335557,0.0011811623283097816,composite_any,migstock_oecd,ols|FE=twoway|cl=cw,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",37145,"OECD stock, cluster country-wave"
+r5_07,-0.005271323520555187,0.0031111666153463657,0.09020377784365707,healthcare,migstock_oecd,logit|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",36808,"OECD stock, healthcare logit"
+r5_08,0.002139536163302553,7.524689899153158e-05,0.0,composite_any,migstock_oecd,ols|FE=twoway|cl=country,all(15),"all(1996,2006,2016)","age,educ,female,employed,log_gdp,wdi_unempilo,socx_oecd",19599,"OECD stock, macro controls"
+r5_09,0.001165374281966058,9.205058898803727e-05,0.0,composite_any,migstock_oecd,ols|FE=twoway|cl=country,western,"all(1985,1996,2006,2016)","age,educ,female,employed",17719,"OECD stock, western only"
+r5_10,-0.004169181305722834,6.208015407872526e-05,0.0,composite_any,migstock_oecd,ols|FE=twoway|cl=country,all(21),"2006,2016","age,educ,female,employed",28503,"OECD stock, recent waves"

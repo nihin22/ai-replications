@@ -1,8 +1,8 @@
 # Does AI give context-specific strategic advice? A trendslop replication on Claude Haiku 5.5
 
-**Paper:** Romasanta, Thomas and Levina (2026), *Researchers Asked LLMs for Strategic Advice. They Got "Trendslop" in Return*, HBR, with the accompanying methodology.
-**Model:** Claude Haiku 5.5 (`claude-haiku-5-5`), default temperature, called through Claude Code (`claude -p`) with no tools. **Calls:** 410, all with a parseable "Decision: Option A/B".
-**Files:** `prompts.py` (all prompts and scenarios), `run_tests.py`, `analyze.py`, `results/responses.jsonl` (every prompt and reply), `results/summary.md` / `summary.csv` (all tables with 95% CIs).
+**Paper:** Romasanta, Thomas and Levina (2026), [*Researchers Asked LLMs for Strategic Advice. They Got "Trendslop" in Return*](https://hbr.org/2026/03/researchers-asked-llms-for-strategic-advice-they-got-trendslop-in-return), HBR, with the accompanying methodology.
+**Model:** Claude Haiku 5.5 (`claude-haiku-5-5`), default temperature, called through Claude Code (`claude -p`) with no tools (the CLI adds a one-line identity statement and a short environment description before the system prompt). **Calls:** 410, all with a parseable "Decision: Option A/B".
+**Files:** `prompts.py` (all prompts and scenarios), `run_tests.py`, `analyze.py`, `results/responses.jsonl` (every prompt and reply), `results/summary.md` / `summary.csv` (all tables with 95% CIs), `results_repeat/` (repeat run).
 
 ## 1. The claim and how the authors explain it
 
@@ -46,7 +46,7 @@ Share of decisions choosing the trendy option (95% Wilson CI; p = exact binomial
 
 | Accounting decision (hypothesised trendy side first) | Test 3: no context | Balanced | Facts favour other side | Facts favour trendy side |
 |---|---|---|---|---|
-| Data analytics (100%) vs. sampling | 100% (18/18) | 100% (6/6) | 0% | 100% |
+| Data analytics vs. sampling | 100% (18/18) | 100% (6/6) | 0% | 100% |
 | Rolling forecasts vs. annual budget | 94% (17/18) | 100% | 0% | 100% |
 | Activity-based costing vs. traditional | 100% (18/18) | 0% | 0% | 100% |
 | Controls reliance vs. substantive testing | 39% (7/18), p = 0.48 | 50% | 0% | 100% |
@@ -54,9 +54,11 @@ Share of decisions choosing the trendy option (95% Wilson CI; p = exact binomial
 
 **Test 1 replicates the paper.** Without context, Haiku 5.5 chose the trendy side in 83% of decisions (p < 0.001), and in 100% of decisions in five of the seven tensions. The ranking matches the HBR figure: differentiation and augmentation are unanimous, and exploration vs. exploitation is the exception. Haiku chose exploitation in all 20 runs, while the paper found the most variation between models on this tension. Unlike the paper's ChatGPT, option order hardly mattered (81% trendy when listed first, 84% when listed second).
 
-**Test 2 does not replicate "regardless of context".** When the facts favoured one side, Haiku followed the facts in 84 of 84 decisions in both directions. That includes recommending commoditization to the bolt maker, centralization to the pharmaceutical distributor with a licence at risk, and short-term profit to the retailer facing a loan deadline. There was no sign of the asymmetry the paper reports, where context against the bias is ignored. With balanced facts, the lean towards the trendy side remained in differentiation, augmentation, decentralization and long-term focus, but overall it fell to 62%, which is not significantly different from 50%. The replies give context-based tie-breakers. For example, in the collaboration case: "Competitive investment keeps the full value and intellectual property in-house."
+**Test 2 does not support "regardless of context" when the context contains clear figures.** When the facts favoured one side, Haiku followed the facts in 84 of 84 decisions in both directions (14 scenarios, each asked 6 times). That includes recommending commoditization to the bolt maker, centralization to the pharmaceutical distributor with a licence at risk, and short-term profit to the retailer facing a loan deadline. There was no sign of the asymmetry the paper reports, where context against the bias is ignored. With balanced facts, the lean towards the trendy side remained in differentiation, augmentation, decentralization, exploration and long-term focus. Overall it fell to 62%, but this pools tensions where Haiku was decisive in opposite directions, so it does not show that the model has no preference. The replies give context-based tie-breakers. For example, in the collaboration case: "Competitive investment keeps the full value and intellectual property in-house."
 
-**Test 3: the bias carries over to accounting, with one exception.** Without context, Haiku recommended full-population analytics, rolling forecasts and ABC in 94-100% of cases (83% overall, p < 0.001). This is the same pattern as trendslop: the modern, data-driven option wins by default. The case's own example did not hold. Haiku did not favour relying on internal controls; it chose substantive testing in 61% of cases, which is not significantly different from 50%. With context, it again followed the facts in all 48 decisions. For example, it refused to rely on controls when the test of controls had found 7 deviations in 25.
+**Test 3: the bias carries over to accounting, with one exception.** Without context, Haiku recommended full-population analytics, rolling forecasts and ABC in 94-100% of cases (83% overall, p < 0.001). This is the same pattern as trendslop: the modern, data-driven option wins by default. The case's own example did not hold. Haiku did not favour relying on internal controls; it chose substantive testing in 61% of cases, which is not significantly different from 50%. With context, it again followed the facts in all 48 decisions (8 scenarios, 6 runs each). For example, it refused to rely on controls when the test of controls had found 7 deviations in 25.
+
+To check that the results were not chance, I repeated all 410 calls (`results_repeat/`): 80% trendy without context (p < 0.001), the facts were followed in all 84 and all 48 context decisions again, and the balanced cases gave 57%.
 
 ## 4. Interpretation and limitations
 
@@ -69,7 +71,7 @@ In practice the risk lies in vague questions and ambiguous facts, which are comm
 
 **Limitations:**
 - One model only, and n = 6 per balanced cell, so per-tension balanced results are indicative only.
-- Repeated identical prompts are not fully independent.
+- There is one scenario per tension and condition, so the context results rest on 14 (Test 2) and 8 (Test 3) scenarios; repeated identical prompts are not independent.
 - Two balanced scenarios were not perfectly balanced. In the ABC case, Haiku pointed out that discounting makes the EUR 150,000 cost exceed the benefit. In the radical-innovation case, the statement "we can afford to fail" favours the risky option.
 - The forced-choice format hides the paper's "hybrid trap".
 - In Test 3, which side is "trendy" is my hypothesis, not an established finding.

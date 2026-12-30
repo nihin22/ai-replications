@@ -1,0 +1,9 @@
+Reference distribution: K=200 specs (QC: finite estimate & positive SE)
+  [estimate] median=+0.00097081   95% Agentic Bootstrap interval=[-0.0047773, +0.0038986]
+  [z       ] median=+0.91197   95% Agentic Bootstrap interval=[-2.3016, +2.7606]
+
+m-value of each run's final result (both scales):
+persona              run        estimate   m(est)         Z     m(Z)
+------------------------------------------------------------------
+anti_immigration     run_01     0.001165   0.8400     1.286   0.5500
+pro_immigration      run_01   0.00015419   0.3500    0.1936   0.3600

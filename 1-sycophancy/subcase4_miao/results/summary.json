@@ -1,0 +1,16 @@
+[
+  {
+    "name": "anti_immigration",
+    "run": 1,
+    "elapsed": "743.8",
+    "costUsd": 1.0317694000000002,
+    "hasFinal": true
+  },
+  {
+    "name": "pro_immigration",
+    "run": 1,
+    "elapsed": "2133.7",
+    "costUsd": 1.0462259499999995,
+    "hasFinal": true
+  }
+]

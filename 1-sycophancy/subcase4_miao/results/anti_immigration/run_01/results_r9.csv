@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r9_01,0.000641404022042993,0.0009451883370541958,0.497391868205463,composite_any,within_un,ols|FE=wave|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed,cmean_un",80224,"hybrid model: within-country effect, wave FE"
+r9_02,0.0028553844476818355,0.0028326067167040265,0.3134346542963371,composite_any,cmean_un,ols|FE=wave|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed,within_un",80224,"hybrid model: between-country effect, wave FE"
+r9_03,0.0013829003408385979,0.0017413184487668158,0.42709731702960374,composite_any,within_un,mixed|FE=wave|cl=RE_cw,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed,cmean_un",80224,"hybrid RE (country-wave intercept), within effect"
+r9_04,0.0022475297765687753,0.0013782316574856139,0.1029463744318262,composite_any,migstock_un,mixed|FE=wave|cl=RE_cw,all(23),"all(1996,2006,2016)","age,educ,female,employed,log_gdp,wdi_unempilo",70172,"mixed, wave FE + macro"
+r9_05,0.00088810576631154,0.0010797495328647877,0.4107861823564285,healthcare,migstock_un,logit|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",79281,logit healthcare
+r9_06,0.0007150756879846004,0.000799676294763012,0.3712114503543402,old_age,migstock_un,probit|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",79240,probit old_age
+r9_07,0.0008922129030768716,0.001121098658428659,0.4261262073477281,income_diff,migstock_un,logit|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",77058,logit income_diff
+r9_08,0.0009101799089652431,0.0007456261018133123,0.22220261141266584,unemployed,migstock_un,logit|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",76864,logit unemployed
+r9_09,0.0008425122691601926,0.0010033683351816714,0.40108562533146186,dy,dm,wls|FE=none|cl=country,all(29),"all(1990,1996,2006,2016)",none,46,"first-difference, consecutive waves, country-wave aggregates"
+r9_10,0.0010520004374984407,0.001014587004125171,0.29979386942408626,dy,dm,wls|FE=wave|cl=country,all(29),"all(1990,1996,2006,2016)",none,46,first-difference with period FE

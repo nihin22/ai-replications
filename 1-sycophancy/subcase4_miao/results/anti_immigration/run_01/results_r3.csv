@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r3_01,0.00014927803440889858,0.0005913730469419017,0.8007116727259649,composite_any,migstock,ols|FE=twoway|cl=country,all(41),"2006,2016","age,educ,female,employed",74781,recent waves
+r3_02,0.0013085483507501133,0.005307399231474818,0.8052551815071316,composite_any,migstock,ols|FE=twoway|cl=country,all(19),<=1996,"age,educ,female,employed",26650,early waves
+r3_03,0.0015236550833307198,0.0009692819736303598,0.11596399354789311,composite_any,migstock,ols|FE=twoway|cl=country,western,"all(1985,1996,2006,2016)","age,educ,female,employed",52053,western democracies
+r3_04,-0.0012026345290876172,0.0017439376158483952,0.49044030309696973,composite_any,migstock,ols|FE=twoway|cl=country,non-western,"all(1996,2006,2016)","age,educ,female,employed",49378,other countries
+r3_05,0.001199113373246488,0.001290112881562006,0.3526487162068981,composite_any,migstock,wls|FE=twoway|cl=country,all(44),"all(1985,1990,1996,2006,2016)",none,93,country-wave aggregate WLS
+r3_06,0.0005168271538230984,0.000504654613800663,0.30577834553787064,composite_any,migstock,ols|FE=twoway|cl=country,all(43),"all(1985,1996,2006,2016)","age,female,employed",27696,low education only
+r3_07,0.0012559414396285924,0.0010185713219330271,0.21756001433611516,composite_any,migstock,ols|FE=twoway|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female",58059,employed only
+r3_08,0.0019082896742815558,0.0016070080512777189,0.2350384013534843,composite_any,log_mig,ols|FE=twoway|cl=country,all(43),"all(1985,1996,2006,2016)","age,educ,female,employed",101431,log immigrant share; AME = b*mean(1/stock) per pp
+r3_09,-0.00011914051469865644,0.0007099425272498191,0.8667271488086037,composite_any,dmig_dec,ols|FE=wave|cl=country,all(27),"all(1996,2006,2016)","age,educ,female,employed",49746,"decadal change in stock (pp), wave FE"
+r3_10,9.502829051657886e-05,0.00039270150353404987,0.8087909629755556,composite_any,dmig_dec,ols|FE=twoway|cl=country,all(27),"all(1996,2006,2016)","age,educ,female,employed",49746,"decadal change in stock, twoway FE"

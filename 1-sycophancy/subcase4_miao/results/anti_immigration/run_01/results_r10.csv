@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r10_01,0.0011756048945052626,0.0008960464726783542,0.18952317622156567,composite_any,mig_avg,ols|FE=twoway|cl=country,all(28),"all(1985,1996,2006,2016)","age,educ,female,employed",84598,mean of three stock sources
+r10_02,0.0010491830174841818,0.0009577530421653537,0.27331384827023797,composite,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",71153,complete-case composite
+r10_03,0.0010388479325212621,0.0009562435887749835,0.2773090459510774,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),1996+,"age,educ,female,employed",76962,1996 onward
+r10_04,0.0010388479325212621,0.0009562435887749835,0.2773090459510774,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1996,2006,2016)","age,educ,female,employed",76962,exclude provisional
+r10_05,0.001331803633833417,0.0010070302999856226,0.1859997061491916,composite_any,migstock_un,ols|FE=twoway|cl=country,western,"all(1985,1996,2006,2016)","age,educ,female,employed",44460,"western, >=2 waves"
+r10_06,-0.0011678974019300025,0.001814531330485597,0.5198116021107622,composite_any,migstock_un,ols|FE=twoway|cl=country,non-western,"all(1996,2006,2016)","age,educ,female,employed",35764,"non-western, >=2 waves"
+r10_07,0.0011654596382640954,0.0009125345052607822,0.20154303108718885,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,employed",39176,men
+r10_08,0.0008478426613671315,0.001030890010386565,0.4108279117993574,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,employed",41048,women
+r10_09,0.000570723458309776,0.0014113550762131725,0.6859334651632434,composite_any,migstock_un,ols|FE=none|cl=country,all(26),"all(2006,2016)","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",34204,"pooled, full controls (classic spec)"
+r10_10,0.0004017688210886613,0.0014306914165367602,0.7788473597715875,composite_any,migstock_un,ols|FE=wave|cl=cw,all(26),"all(2006,2016)","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",34204,"pooled full controls wave FE, cl country-wave"

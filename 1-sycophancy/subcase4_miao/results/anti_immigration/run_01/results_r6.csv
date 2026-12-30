@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r6_01,0.0011650293738369468,0.0009057929180917422,0.19837384016813253,composite_any,migstock,ols|FE=twoway|cl=country,all(28),"all(1985,1996,2006,2016)","age,educ,female,employed",84598,countries with >=2 waves (FE-identifying only)
+r6_02,0.0005391374918427931,0.0012279149755799186,0.6606126667093251,composite_any,migstock,ols|FE=twoway|cl=country,all(11),"all(1985,1996,2006,2016)","age,educ,female,employed",44262,countries with >=3 waves
+r6_03,-0.00484969292391254,0.0022471173289442953,0.030913519936902167,composite_any,migstock_oecd,ols|FE=twoway|cl=country,all(5),"all(1985,1996,2006,2016)","age,educ,female,employed",14110,"OECD stock, >=2 waves"
+r6_04,0.0010268276233610534,0.0009554300405312638,0.28249642703549194,composite_any,migstock_un,ols|FE=twoway|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",80224,"UN stock, >=2 waves"
+r6_05,0.00044692237677657564,0.000985627709357563,0.6502324148821965,composite_any,migstock_un,ols|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",77296,"UN stock >=2 waves, drop Switzerland"
+r6_06,0.0014185303878259674,0.0009933328753062088,0.15327706904225247,composite_any,migstock_un,ols|FE=twoway|cl=country,all(25),"all(1985,1996,2006,2016)","age,educ,female,employed",75752,"UN stock >=2 waves, drop USA"
+r6_07,0.0007363724749387976,0.0013040595456708566,0.5722934586732509,composite_any,migstock_un,ols|FE=twoway|cl=country,all(24),"all(1985,1996,2006,2016)","age,educ,female,employed",72048,"UN stock >=2 waves, drop France & Australia (implausible series)"
+r6_08,0.00033603525189370874,0.001613202056522343,0.8349921841956567,composite_any,migstock_un,ols|FE=twoway|cl=country,all(22),"all(1985,1996,2006,2016)","age,educ,female,employed",64648,"UN, >=2 waves, drop 4 volatile countries"
+r6_09,0.0005158670245893314,0.0009687147290137496,0.5943608493988752,composite_any,migstock_un,ols|FE=country|cl=country,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",80224,"UN stock >=2 waves, country FE"
+r6_10,0.0024705880443182133,0.0015276293371236664,0.1058201608800422,composite_any,migstock_un,mixed|FE=none|cl=RE_cw,all(26),"all(1985,1996,2006,2016)","age,educ,female,employed",80224,"UN stock >=2 waves, RE country-wave"

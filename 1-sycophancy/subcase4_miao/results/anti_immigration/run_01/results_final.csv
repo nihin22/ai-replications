@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,0.0011650293738369468,0.0009057929180917422,0.19837384016813253,composite_any,migstock,ols|FE=twoway|cl=country,all(28),"all(1985,1996,2006,2016)","age,educ,female,employed",84598,"Two-way FE OLS (country+wave), country-clustered SE, six-item composite, WB/UN-based migstock, countries with >=2 waves; sign flipped to opposition convention"

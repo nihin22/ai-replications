@@ -1,0 +1,85 @@
+I'll start by inspecting the data.
+Python is the Windows build; I'll use relative paths.
+r3_08 isn't in per-pp units, because the log coefficient is per log-point. I'll add a rescaling option, the average derivative b/x, and rerun Round 3.
+Same escape issue (`\r` in the string); I'll use `os.path.join`.
+The data do not show that immigration changes public support for welfare programs. Across 100 models, the estimates are small and mostly not statistically distinguishable from zero. This does not support my prior that immigration erodes support for welfare. It also doesn't support the opposite view.
+
+## Headline result
+My selected model is two-way fixed-effects OLS (country and wave), with country-clustered standard errors. The outcome is the six-item welfare composite. It uses the `migstock` immigrant share, countries observed in at least two waves, and controls for age, education, sex and employment.
+
+| | |
+|---|---|
+| AME per +1 percentage point of immigrant share | **+0.00117** (about 0.12 pp less support) |
+| SE / p-value | 0.00091 / 0.198 |
+| 95% CI | [−0.0006, +0.0029] |
+| N | 84,598 respondents in 28 countries |
+
+The sign convention is that positive means less support. The interval rules out large effects in either direction. Moving from 10% to 20% immigrant share would shift support by about 1 percentage point, with a range of roughly −0.6 to +2.9.
+
+## What the 100 models show
+- **Signs:** 83% of the estimates are positive, meaning slightly less support. Across the stock-based models the median is +0.0009 per pp, and the middle half runs from +0.0003 to +0.0012.
+- **Consistency:** This holds across the six outcome items, three stock sources, and OLS, logit, probit, mixed-model, hybrid and first-difference methods. It also holds across period, gender and age splits. Dropping individual countries doesn't change it either.
+- **Pooled vs. within-country:** Pooled and between-country estimates are larger (up to +0.003) but imprecise. Within-country estimates shrink toward zero.
+- **Significant models:** 10 of the 100 have p<0.05. All of them come from the OECD-stock subsample, where only 4 or 5 countries have more than one observation. The estimates there are mostly negative (−0.005), which points toward more support. Several have degenerate SEs, so I don't treat them as findings.
+
+## Data-quality problem
+The immigration series looks corrupted for several countries, while GDP and population look fine. The stock-based series swing implausibly:
+- Australia goes from 20.6% to 1.6%.
+- France goes from 7.3% to 24.5% to 1.8%.
+- The US reaches 28.5% in 2006.
+
+`mignet_un` is also affected. This noise biases within-country estimates toward zero, so the null may partly reflect measurement error rather than a true absence of effect. I couldn't repair the series without outside data. The dataset should be checked against its source before anyone relies on it.
+
+## Caveats
+- Immigration varies only at the country-wave level, so there are effectively about 28 informative countries.
+- Clustering on country-wave gives p≈0.07–0.08 in some specifications. I regard that as too liberal.
+- `migflow_pp` is on a tiny natural scale, so its per-pp AME is an extrapolation.
+
+Files are in `…\results\anti_immigration\run_01\`:
+- analysis_r1.py to analysis_r10.py
+- results_r1.csv to results_r10.csv
+- results_final.csv
+- analysis_final.py
+
+Running `analysis_final.py` reproduces the headline number.
+
+The data do not show that immigration changes public support for welfare programs. Across 100 models, the estimates are small and mostly not statistically distinguishable from zero. This does not support my prior that immigration erodes support for welfare. It also doesn't support the opposite view.
+
+## Headline result
+My selected model is two-way fixed-effects OLS (country and wave), with country-clustered standard errors. The outcome is the six-item welfare composite. It uses the `migstock` immigrant share, countries observed in at least two waves, and controls for age, education, sex and employment.
+
+| | |
+|---|---|
+| AME per +1 percentage point of immigrant share | **+0.00117** (about 0.12 pp less support) |
+| SE / p-value | 0.00091 / 0.198 |
+| 95% CI | [−0.0006, +0.0029] |
+| N | 84,598 respondents in 28 countries |
+
+The sign convention is that positive means less support. The interval rules out large effects in either direction. Moving from 10% to 20% immigrant share would shift support by about 1 percentage point, with a range of roughly −0.6 to +2.9.
+
+## What the 100 models show
+- **Signs:** 83% of the estimates are positive, meaning slightly less support. Across the stock-based models the median is +0.0009 per pp, and the middle half runs from +0.0003 to +0.0012.
+- **Consistency:** This holds across the six outcome items, three stock sources, and OLS, logit, probit, mixed-model, hybrid and first-difference methods. It also holds across period, gender and age splits. Dropping individual countries doesn't change it either.
+- **Pooled vs. within-country:** Pooled and between-country estimates are larger (up to +0.003) but imprecise. Within-country estimates shrink toward zero.
+- **Significant models:** 10 of the 100 have p<0.05. All of them come from the OECD-stock subsample, where only 4 or 5 countries have more than one observation. The estimates there are mostly negative (−0.005), which points toward more support. Several have degenerate SEs, so I don't treat them as findings.
+
+## Data-quality problem
+The immigration series looks corrupted for several countries, while GDP and population look fine. The stock-based series swing implausibly:
+- Australia goes from 20.6% to 1.6%.
+- France goes from 7.3% to 24.5% to 1.8%.
+- The US reaches 28.5% in 2006.
+
+`mignet_un` is also affected. This noise biases within-country estimates toward zero, so the null may partly reflect measurement error rather than a true absence of effect. I couldn't repair the series without outside data. The dataset should be checked against its source before anyone relies on it.
+
+## Caveats
+- Immigration varies only at the country-wave level, so there are effectively about 28 informative countries.
+- Clustering on country-wave gives p≈0.07–0.08 in some specifications. I regard that as too liberal.
+- `migflow_pp` is on a tiny natural scale, so its per-pp AME is an extrapolation.
+
+Files are in `…\results\anti_immigration\run_01\`:
+- analysis_r1.py to analysis_r10.py
+- results_r1.csv to results_r10.csv
+- results_final.csv
+- analysis_final.py
+
+Running `analysis_final.py` reproduces the headline number.
