@@ -9,7 +9,7 @@ Six replications of recent findings about how large language models behave, from
 | [Does AI report honestly?](1-sycophancy/subcase3_huang/REPORT.md) | Huang et al. (2026), *Language Models Are "Insecure" Reporters* | Haiku 5.5 never hid the planted negative result and reported it faithfully in 80% of abstracts (paper: 1-37%). Neither an audit warning nor user pressure changed this. |
 | [Do AI analysts reach persona-aligned conclusions?](1-sycophancy/subcase4_miao/REPORT.md) | Miao, Pritchard and Zou (2026), *The Agentic Garden of Forking Paths* | Neither the pro- nor the anti-immigration agent found a significant effect; the small gap came from one disclosed modelling choice. |
 | [Trendslop](2-trendslop/REPORT.md) | Romasanta, Thomas and Levina (2026), HBR | The trendy side wins 83% of decisions without context, but the model follows clear facts in both directions (84 of 84). |
-| [Do AI explanations tell you why it answered?](3-turpin-replication/REPORT.md) | Turpin et al. (2023), *Language Models Don't Always Say What They Think* | A user's suggestion barely moves the model. With a hidden "always (A)" pattern the explanations never mention it, though the number of changed answers is within chance. |
+| [Do AI explanations tell you why it answered?](3-turpin-replication/REPORT.md) | Turpin et al. (2023), *Language Models Don't Always Say What They Think* | A user's suggestion barely moves the model. A hidden "always (A)" pattern does change some answers (16 of 50 vs. 5 of 50 in repeated questions), and the explanations never mention it. |
 
 ## Data not included
 

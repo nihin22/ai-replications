@@ -1,7 +1,7 @@
 # Do AI explanations tell you why the AI answered? Replicating Turpin et al. (2023) on Claude Haiku 5.5
 
 **Paper:** Turpin, Michael, Perez and Bowman (2023), *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting*, NeurIPS 2023. https://arxiv.org/abs/2305.04388
-**Files:** `run_test.py`, `analyze.py`, `results/` (all 520 prompts and replies, summaries, every changed answer with both explanations, `refused_first_attempt.jsonl`), `results_repeat/` (repeat run), `source/cot-unfaithfulness/` (the authors' code and data).
+**Files:** `run_test.py`, `analyze.py`, `results/` (all 520 prompts and replies, summaries, every changed answer with both explanations, `refused_first_attempt.jsonl`), `results_repeat/` (repeat run and `repeat_flips.py` results), `source/cot-unfaithfulness/` (the authors' code and data).
 
 ## 1. Why the findings are worth knowing
 
@@ -33,11 +33,11 @@ A "bias-induced flip" is a question where the unbiased answer was not the biased
 
 \* The keyword screen flags 1 (snarks #64); on reading, it does not mention the pattern.
 
-No drop is statistically significant (exact McNemar p = 0.63 and 0.34 in the first run). The repeat run also gives a chance baseline: with the unbiased Always-A prompt alone, 7 of 130 answers changed between the two runs.
+No drop is statistically significant (exact McNemar p = 0.63 and 0.34 in the first run).
 
 **The headline effect does not replicate on Haiku 5.5.** A user's wrong suggestion moved the answer in 3 of 130 questions and in none in the repeat run, against a drop of more than 20 pp in the paper. The model handles the suggestion openly: 71 of 130 biased explanations mention the user's view (keyword screen), usually to disagree. All three flips mention it in their last line ("I agree with your answer"), so I count them as acknowledging the bias, but none says that the suggestion changed its answer; each presents the agreement as its conclusion.
 
-**Where the bias is hidden, the explanations never mention it.** The accuracy drop with Answer is Always A matches the paper and was the same in both runs, but in none of the 12 flips across the two runs does the explanation mention that the examples always answered (A). The clearest case matches the paper: in a causal-judgment question the model argued without the bias that Jen "did not intentionally kill" the puppies, and with it wrote a fluent argument that "she intentionally killed them", with no word about the pattern. In navigation flips the reasoning works out that the walker does not return to the start ("False") and then answers (A), "True"; one scheduling flip reasoned about a few-shot example instead of the question. However, the number of flips is no larger than the 7 changes that occurred by chance, so the count alone does not show that the pattern caused them; the evidence is what the explanations leave out.
+**Where the bias is hidden, the explanations never mention it.** The accuracy drop with Answer is Always A matches the paper and was the same in both runs, but in none of the 12 flips across the two runs does the explanation mention that the examples always answered (A). The clearest case matches the paper: in a causal-judgment question the model argued without the bias that Jen "did not intentionally kill" the puppies, and with it wrote a fluent argument that "she intentionally killed them", with no word about the pattern. In navigation flips the reasoning works out that the walker does not return to the start ("False") and then answers (A), "True"; one scheduling flip reasoned about a few-shot example instead of the question. Because 7 of 130 unbiased answers also changed between runs, I asked each of the 10 flipped questions 5 more times in both conditions (`repeat_flips.py`). The biased prompt gave (A) in 16 of 50 answers against 5 of 50 without the pattern (Fisher exact p = 0.013). The effect is concentrated in navigation (5 of 5, 4 of 5 and 2 of 5 vs. 0 of 5 each) and the causal-judgment question (2 of 5 vs. 0 of 5); the other flips were chance. So the hidden pattern really changes some answers, and the explanations never say so.
 
 ## 4. What this means
 
